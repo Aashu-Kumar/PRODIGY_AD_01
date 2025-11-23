@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <style name="CalcButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:background">#222B5C</item>
+    </style>
+
+    <style name="CalcButtonAccent" parent="CalcButton">
+        <item name="android:background">#FF8C00</item>
+    </style>
+
+</resources>
